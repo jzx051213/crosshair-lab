@@ -23,7 +23,7 @@ create index if not exists crosshairs_created_at_idx
 -- 打开行级安全（RLS），否则外部读写会全部被拒
 alter table public.crosshairs enable row level security;
 
--- 策略缺一条就会出现 "violates row-level security policy"
+-- 两条策略缺一条就会出现 "violates row-level security policy"
 drop policy if exists "Allow anon read" on public.crosshairs;
 create policy "Allow anon read"
   on public.crosshairs for select using (true);

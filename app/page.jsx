@@ -68,7 +68,7 @@ export default function HomePage() {
           <span>02 / VALORANT</span>
           <h3>照着数值手调</h3>
           <p>
-            用「VALORANT」预设做底，把颜色、线长、间隙按预览里的数值拄进游戏设置。中心点与描边建议保持一致，
+            用「VALORANT」预设做底，把颜色、线长、间隙按预览里的数值抄进游戏设置。中心点与描边建议保持一致，
             观感最接近。
           </p>
         </article>
