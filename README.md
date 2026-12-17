@@ -56,10 +56,29 @@ vercel --prod
 | NODE_ENV | production |
 | CLIENT_BASE_PATH | / |
 
+## 线上环境
+
+| 项 | 值 |
+| --- | --- |
+| 生产地址 | https://crosshair-lab.vercel.app |
+| 自定义域名 | https://jiangzhengxi05.rangzijigenghao.online |
+| Vercel 项目 | jett15/crosshair-lab（Hobby） |
+| Supabase 项目 | crosshair-lab（组织 jiangzhengxi.task3，Asia-Pacific） |
+| 仓库 | https://github.com/jzx051213/crosshair-lab |
+
+### 域名 DNS 记录（在 rangzijigenghao.online 的 DNS 后台添加）
+
+| 类型 | 主机记录 | 记录值 |
+| --- | --- | --- |
+| CNAME | 「jiangzhengxi05」 | cc65547001a6975d.vercel-dns-017.com. |
+| TXT | 「_vercel」 | vc-domain-verify=jiangzhengxi05.rangzijigenghao.online,4152a71c2973053a6330 |
+
+两条记录都加好、DNS 生效后，回到 Vercel → Domains 点刷新，状态会变成 Valid Configuration。
+
 ## 绑定域名
 
 Vercel → 项目 → Settings → Domains → Add，输入 `jiangzhengxi05.rangzijigenghao.online`，
-按提示到域名 DNS 后台添加它给出的 **CNAME**（指向 `cname.vercel-dns.com`）和 **TXT**（`_vercel` 验证）两条记录。
+按提示到域名 DNS 后台添加它给出的 **CNAME** 和 **TXT**（`_vercel` 验证）两条记录。
 
 ## 目录
 
